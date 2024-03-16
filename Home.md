@@ -72,17 +72,20 @@ There's a grace period of day 1, after that they spawn.
 ***
 
 **10. Can I modify your modpack as a base and make my own modpack with it?**
+
 Yes you can, but you cannot reupload the modpack anywhere else except playing privately with your friends, I don't allow people use my modpack and reupload it as their own, even with modifications or slight changes.
 
 ***
 
 **11. Can I use the city generation datapack on my modpack?**
+
 No, you can't, we worked hard for the datapack for almost a year and we would like to keep it within this modpack only.
 In the future, we might split it out as another data pack for the lost cities variant using vanilla blocks if the modpack gets popular.
 
 ***
 
 **12. Why is the modpack laggy despite I have sufficient ram?**
+
 The lag comes from the generation of the city itself, if you haven't been to new chunks and started to explore to new places, the game will lag with the generations and it is normal, it'll stop once the chunks are finished generating and going to the same place won't lag anymore. Use Chunky to pre-generate all the chunks for a smoother experience. 
 
 ***
