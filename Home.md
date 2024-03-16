@@ -138,4 +138,5 @@ It might be ran out of battery, or you changed the keybind, check the quest book
 By default, cities are under uncommon category, but you can tweak it to be full cities except for a few biomes that aren't included.
 Go to your defaultconfigs in your folder, open lostcities-server.toml and change the selectedProfile to "deceasedcraft_onlycities".
 For world already created, go to your world/serverconfig/lostcities-server.toml and select the same profile. 
+
 ![image](https://github.com/TqLxQuanZ/DeceasedCraft/assets/31058251/8970f107-456f-4204-80a2-3222b15107e6)
