@@ -39,7 +39,7 @@ For server pack, please don't use any other converter or server pack creator or 
 
 ***
 
-**4. Mods failed to load during startup **
+**4. Mods failed to load during startup**
 Try restart minecraft, sometimes it happens.
 
 
