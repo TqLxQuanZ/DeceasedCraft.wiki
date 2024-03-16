@@ -18,7 +18,7 @@ It's very obvious to see if something went wrong, especially the chat will show 
 
 ***
 
-## **2. City's not generating, or the game isn't launching etc **
+## **2. City's not generating, or the game isn't launching etc**
 
 How do you install the modpack? Manual Install or launcher?
 
