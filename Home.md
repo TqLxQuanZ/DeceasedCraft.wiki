@@ -14,6 +14,8 @@ It's very obvious to see if something went wrong, especially when the chat will 
 
 = Try reinstalling the modpack clean, don't add anything new when reinstalling and try it out if it works, especially in single-player as well.
 
+**= Never EVER use a custom map, the whole modpack's gameplay is tied along with lostcities's custom generation, if you play with a custom map you're essentially LOSING everything.**
+
 ***
 
 ## **2. The city's not generating, or the game isn't launching etc**
