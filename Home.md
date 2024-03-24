@@ -141,3 +141,6 @@ Go to your defaultconfigs in your folder, open lostcities-server.toml and change
 For world already created, go to your world/serverconfig/lostcities-server.toml and select the same profile. 
 
 ![image](https://github.com/TqLxQuanZ/DeceasedCraft/assets/31058251/8970f107-456f-4204-80a2-3222b15107e6)
+
+## **21. Why LAN isn't working properly?**
+Either the LAN mod itself has issue, or there are some mods have issue on LAN, please play with a dedicated server instead. 
