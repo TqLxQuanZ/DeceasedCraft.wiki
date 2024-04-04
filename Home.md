@@ -33,7 +33,9 @@ For the server pack, please don't use any other converter or server pack creator
 
 ## **3. Do Zombies get stronger with time?**
 = Nope, they get stronger and spawn more types of variety when you go further away from the spawn point, exceeding 15k blocks is where mutated enemies start to spawn normally outside of Wasteland and more variety of zombies too.
+
 = If you do like more challenges, consider moving out of 15k blocks away from the spawn point and setting a base there.
+
 = Only hordes get stronger with player **in-game** time.
 
 
@@ -52,18 +54,18 @@ If you want to look for the blaze rod or blazes, look into the quest book, they'
 ***
 
 ## **6. How do I cure the infection?**
-Eat a golden apple, which can be found in hospital, or crafting via specific steps.
+Eat a golden apple, which can be found in hospital, or crafting via specific steps. Read the quest book please.
 
 
 ***
 
 ## **7. Does the librarian still have mending?**
-Yes, Tier 5 masterwork level, but not guaranteed
+Yes, Tier 5 masterwork level, but not guaranteed. Please read the quest book again.
 
 ***
 
 ## **8. Why doesn't the zombie spawn?**
-There's a grace period of day 1, after that they spawn.
+There's a grace period of day 1, after that they spawn. Please read the quest book again.
 
 ***
 
@@ -84,9 +86,10 @@ In the future, we might split it out as another data pack for the lost cities va
 
 ***
 
-## **12. Why is the mod pack laggy despite I have sufficient RAM?**
+## **12. Why is the mod pack laggy despite I have sufficient RAM? Or it show connecting to the server or waiting for the server?**
 
-The lag comes from the generation of the city itself, if you haven't been to new chunks and started to explore to new places, the game will lag with the generations and it is normal, it'll stop once the chunks are finished generating and going to the same place won't lag anymore.
+The lag comes from the generation of the city itself, if you haven't been to new chunks and started to explore new places, the game will lag with the generations and it is normal, it'll stop once the chunks are finished generating and going to the same place won't lag anymore.
+
 Use Chunky to pre-generate all the chunks for a smoother experience. 
 
 ***
